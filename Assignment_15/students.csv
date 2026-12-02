@@ -1,0 +1,10 @@
+ID,Name,Age,Gender,Marks,Attendance
+101,Ananya Sharma,18,F,84,92
+102,"Kumar, Dev",19,M,76,87
+103,Meera Singh,18,F,,96
+ 
+104,Arjun Rao,18,M,93,81
+101,Duplicate Entry,18,F,88,90
+105,Invalid Marks,18,M,115,90
+106,Invalid Attendance,19,F,79,-5
+107,"Riya ""RJ"" Jain",18,F,67,88

@@ -1,0 +1,107 @@
+venky@venkys-MacBook-Air venky_590030136_b6 %
+
+========== Q1.c ==========
+Student name: Roll number: Course name: Subject marks: Subject marks: Subject marks: Saved notes.txt.
+
+========== Q2.c ==========
+Name: Venky Swaroop Sharma
+Roll number: 101
+Course: BTech CSE
+Marks: 84.00 91.00 78.00
+
+Characters: 87
+Words: 14
+Lines: 4
+
+========== Q3.c ==========
+Characters copied: 62
+
+========== Q4.c ==========
+How many students? Roll number: Name: Marks: 
+All student records:
+101 | Sample Student | 84.00
+102 | Demo Student | 89.00
+
+========== Q5.c ==========
+1: The first line.
+2: This is the longest line in the sample story.
+3: The end.
+Longest line: 2 (45 characters)
+This is the longest line in the sample story.
+
+========== Q6.c ==========
+Word to find: Replacement word: Replaced 2 occurrence(s). Saved output.txt.
+
+========== Q7.c ==========
+Text filename: Characters: 21
+Words: 5
+Lines: 2
+Digits: 6
+Alphabets: 8
+Spaces: 3
+Special characters: 2
+
+========== Q8.c ==========
+
+Student 1
+Roll number: Name: Marks: 
+Student 2
+Roll number: Name: Marks: 
+Student 3
+Roll number: Name: Marks: 
+Student 4
+Roll number: Name: Marks: 
+Student 5
+Roll number: Name: Marks: 
+Student records:
+Roll: 101 | Name: Venky Swaroop Sharma | Marks: 84.00
+Roll: 102 | Name: Demo Student A | Marks: 91.00
+Roll: 103 | Name: Demo Student B | Marks: 78.00
+Roll: 104 | Name: Demo Student C | Marks: 88.00
+Roll: 105 | Name: Demo Student D | Marks: 95.00
+
+========== Q9.c ==========
+How many employees? Employee ID: Name: Department: Salary: 
+Employee records:
+ID: 501 | Name: Demo Employee | Department: IT | Salary: 35000.00
+
+========== Q10.c ==========
+Roll number to search: Roll: 101 | Name: Venky Swaroop Sharma | Marks: 84.00
+
+========== Q11.c ==========
+Roll number to update: New marks: Marks updated.
+
+Checking the updated mark with Q10:
+Roll number to search: Roll: 101 | Name: Venky Swaroop Sharma | Marks: 96.00
+
+========== Q12.c ==========
+Integer: Integer: Integer: Integer: Integer: Integer: Integer: Integer: Integer: Integer: Record position (1-10): Record 6 (byte offset 20): 60
+
+========== Q13.c ==========
+Number of records: 8
+Records analyzed: 5
+Skipped records: 3
+Average marks: 81.60
+Highest marks: 93.00
+Lowest marks: 67.00
+Average attendance: 87.60%
+Highest scorer: ID 104 | Arjun Rao | Age 18 | M | Marks 93.00 | Attendance 81.00%
+
+========== Q14.c ==========
+Original: 8 | Duplicate: 1 | Invalid: 2 | Corrected: 1 | Final: 5
+Saved cleaned_students.csv and preprocessing_report.txt.
+
+--- Cleaned CSV ---
+ID,Name,Age,Gender,Marks,Attendance
+101,"Ananya Sharma",18,"F",84,92
+102,"Kumar, Dev",19,"M",76,87
+103,"Meera Singh",18,"F",80,96
+104,"Arjun Rao",18,"M",93,81
+107,"Riya ""RJ"" Jain",18,"F",67,88
+
+--- Preprocessing report ---
+Original records: 8
+Duplicate records: 1
+Invalid records: 2
+Corrected records: 1
+Final records: 5

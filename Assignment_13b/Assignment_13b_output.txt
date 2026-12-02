@@ -1,0 +1,95 @@
+
+venky@venkys-MacBook-Air | Assignment_13b | Q1.c
+Sample input: 5 12 -3 7 20 4
+Enter the number of elements (1-100): Enter 5 integers: Largest: 20
+Smallest: -3
+
+venky@venkys-MacBook-Air | Assignment_13b | Q2.c
+Sample input: 2 3 1 2 3 4 5 6
+Enter rows and columns (1-10 each): Enter the matrix elements row by row:
+Row 1 sum: 6
+Row 2 sum: 15
+Column 1 sum: 5
+Column 2 sum: 7
+Column 3 sum: 9
+
+venky@venkys-MacBook-Air | Assignment_13b | Q3.c
+Sample input: 2 3 1 2 3 4 5 6
+Enter rows and columns (1-10 each): Enter the matrix elements row by row:
+Transpose:
+1 4
+2 5
+3 6
+
+venky@venkys-MacBook-Air | Assignment_13b | Q4.c
+Sample input: Hello world
+Enter a string: Length: 11
+
+venky@venkys-MacBook-Air | Assignment_13b | Q5.c
+Sample input: Pointer practice
+Enter a string: Copied string: Pointer practice
+
+venky@venkys-MacBook-Air | Assignment_13b | Q6.c
+Sample input: apple\nbanana
+Enter the first string: Enter the second string: The first string comes before the second.
+
+venky@venkys-MacBook-Air | Assignment_13b | Q7.c
+Sample input: 12 8
+Enter two integers: Sum: 20
+
+venky@venkys-MacBook-Air | Assignment_13b | Q8.c
+Sample input: 5
+Enter an integer from 0 to 20: Square: 25
+Cube: 125
+Factorial: 120
+
+venky@venkys-MacBook-Air | Assignment_13b | Q9.c
+Sample input: 5 10 20 30 40 50 30
+Enter the number of elements (1-100): Enter 5 integers: Enter the element to search for: Element found at position 3.
+
+venky@venkys-MacBook-Air | Assignment_13b | Q10.c
+Sample input: 5 9 2 7 1 5 1
+Enter the number of elements (1-100): Enter 5 integers: Choose 1 for ascending or 2 for descending: Sorted array: 1 2 5 7 9
+
+venky@venkys-MacBook-Air | Assignment_13b | Q11.c
+Sample input: hello world\nhello
+Enter the first string: Enter the second string: First string length: 11
+Second string length: 5
+Copy of first string: hello world
+The first string comes after the second.
+
+venky@venkys-MacBook-Air | Assignment_13b | Q12.c
+Sample input: 85 90 92
+Enter marks in subject 1 (0-100): Enter marks in subject 2 (0-100): Enter marks in subject 3 (0-100): Total marks: 267 out of 300
+Average marks: 89.00
+Grade: B
+Grading scale: A >= 90, B >= 80, C >= 70, D >= 60, E >= 50, F < 50
+
+venky@venkys-MacBook-Air | Assignment_13b | Q13.c
+Sample input: 101\nAman Sharma\n30000\n35000
+Enter employee ID: Enter employee name: Enter current salary: Enter new salary: 
+Employee ID: 101
+Employee name: Aman Sharma
+Old salary: 30000.00
+Updated salary: 35000.00
+
+venky@venkys-MacBook-Air | Assignment_13b | Q14.c
+Sample input: 2\n101\nBlue Pen\n10\n15.50\n102\nLab Notebook\n5\n75
+Enter the number of products (1-10): 
+Enter details for product 1:
+Product code: Product name: Quantity: Price: 
+Enter details for product 2:
+Product code: Product name: Quantity: Price: 
+Product details:
+
+Product 1
+Code: 101
+Name: Blue Pen
+Quantity: 10
+Price: 15.50
+
+Product 2
+Code: 102
+Name: Lab Notebook
+Quantity: 5
+Price: 75.00
